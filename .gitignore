@@ -1,0 +1,18 @@
+# Proposal documents and SEI program files stay in the team's OneDrive folder; they are not published.
+proposal/
+sei_program/
+*.pdf
+*.pptx
+*.docx
+*.xlsx
+~$*
+
+# Data and outputs are never committed here (see docs/data_sources.md).
+data/
+*.csv
+*.parquet
+*.zip
+
+# OS files
+.DS_Store
+Icon?
