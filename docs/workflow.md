@@ -252,7 +252,9 @@ can be sensitive to how social data enter the model (Wen et al., 2025).
 
 ## Handover checklist
 
-- [ ] Read the final proposal (Sections D, I, J, K), this file and the two reference repositories.
+- [ ] Read the final proposal (Sections D, I, J, K), this file and the two reference repositories. The proposal source
+      is the Overleaf project "SEI 2026: SMR-DataCenter Planning" (owner: the PI, Buxin She); a compiled PDF is in the
+      project's OneDrive folder (`proposal/`).
 - [ ] Run `examples/minimal.py` of smr-datacenter-cogeneration and `make all` of Nuclear-DC-public to see the
       cogeneration model and its checks working.
 - [ ] Set up the provenance register (S0) and fetch the Kansas inputs that need no partner data: ReEDS county network,

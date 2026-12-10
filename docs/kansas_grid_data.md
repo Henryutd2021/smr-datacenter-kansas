@@ -3,7 +3,8 @@
 The proposal's map of Kansas county grid interfaces (Figure 5, reference [9]) and the US county-zone map in the pitch
 are drawn from the public inputs of NLR's Regional Energy Deployment System (ReEDS). The same files give the county
 network of the Kansas demonstration (step S8 in [workflow.md](workflow.md)). This file lists the files, what they
-contain, and how to put them together.
+contain, and how to put them together. The figure as used in the proposal is in the proposal's Overleaf project
+("SEI 2026: SMR-DataCenter Planning", owned by the PI).
 
 - Repository: <https://github.com/ReEDS-Model/ReEDS> (BSD-3-Clause). The older address `NatLabRockies/ReEDS-2.0` is a
   previous home of the model; use `ReEDS-Model/ReEDS`.

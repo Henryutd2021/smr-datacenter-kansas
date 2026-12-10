@@ -43,6 +43,10 @@ The project's K-State OneDrive folder has two more folders, which are not publis
 | `proposal/earlier_stages/` | Pre-proposal brief (August 2026), poster for the SEI Technical Interchange Meeting (2 September 2026), and the "Ideas and data needs" deck (2 September 2026) |
 | `sei_program/` | SEI seed funding RFP and proposal instructions |
 
+The full proposal is maintained on Overleaf as the project **"SEI 2026: SMR-DataCenter Planning"**, owned by the PI
+(Buxin She). It is the authoritative source for the full text, the task descriptions, the figures and the reference
+list; the PDF in `proposal/` is compiled from it. Ask the PI for access.
+
 The earlier-stage documents framed the project as grid–gas–SMR portfolio planning for a representative campus with
 four coupling architectures. The final proposal replaced that framing; follow the final proposal. The earlier
 documents are still useful for their lists of data needs and candidate partners.
@@ -102,6 +106,10 @@ Details for each step are in [docs/workflow.md](docs/workflow.md).
 The full list, with URLs, uses and licences, is in [docs/data_sources.md](docs/data_sources.md).
 
 ## Internal materials (access on request)
+
+Ask the PI (Buxin She) for access to:
+
+- the full proposal source: Overleaf project "SEI 2026: SMR-DataCenter Planning".
 
 Ask Honglin Li for access to:
 
